@@ -1,5 +1,8 @@
 package GabrielJS2005.com.github.gs_indstriaespacial.navigation
 
+import GabrielJS2005.com.github.gs_indstriaespacial.screens.DashboardScreen
+import GabrielJS2005.com.github.gs_indstriaespacial.screens.DisasterDetailScreen
+import GabrielJS2005.com.github.gs_indstriaespacial.screens.StationMonitorScreen
 import androidx.compose.runtime.Composable
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
